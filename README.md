@@ -1,68 +1,41 @@
-
-<div id="top"></div>
-
-<div align="center">
-  <img
-    width="100%"
-    alt="Welcome to my profile!"
-    src="./assets/header.png"
-  >
-</div>
-
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=450&lines=I'm+Om;Student;Computer+Engineering+Student;Future+Software+Developer;Python+Developer;Full+Stack+Developer"
-      alt="Student, Computer Engineering Student, Software Developer"
+      src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=600&lines=I'm+Om;Student;Computer+Engineering+Student;Software+Developer;Full+Stack+Developer;AI+Enthusiast"
+      alt="I'm Omkar, Computer Engineering Student, Software Developer, Full Stack Developer, AI Enthusiast"
     >
   </a>
 </div>
 
 <br>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/actions">
-  <img
-    src="https://img.shields.io/github/actions/workflow/status/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/main.yml?label=Build"
-    alt="Build workflow status"
-  >
-</a>
+<div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img
-    src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat"
-    alt="GitHub followers"
-  >
-</a>
+  <a href="https://github.com/omkarpainjani">
+    <img
+      src="https://img.shields.io/github/followers/omkarpainjani?label=Followers&style=flat"
+      alt="GitHub followers"
+    >
+  </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img
-    src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?label=Stars&style=flat"
-    alt="GitHub stars"
-  >
-</a>
+  <a href="https://github.com/omkarpainjani">
+    <img
+      src="https://img.shields.io/github/stars/omkarpainjani?label=Stars&style=flat"
+      alt="GitHub stars"
+    >
+  </a>
 
-<table align="right">
-  <tr>
-    <td>
-      <a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/blob/main/README.md">
-        <img src="./assets/us_flag.png" alt="English" width="17px">
-        English
-      </a>
-    </td>
-  </tr>
-</table>
+</div>
 
 <br>
 
 <h2>👋 Hi, I'm Om!</h2>
 
 <p>
-  I'm a Computer Engineering student passionate about software development,
-  Python, full-stack development, cloud technologies, and AI.
+  I'm a Computer Engineering student passionate about
+  software development, AI, full-stack development,
+  cloud technologies, and building useful projects.
 </p>
-
-# 💫 About Me:
-🔭 I'm currently working on<br>🤖 Building AI Agents and Local LLM Applications<br>🐳 Learning Docker, DevOps & Cloud Technologies<br>🌐 Building Full Stack Applications with FastAPI & React<br>⚡ Creating Automation Workflows using n8n & Ollama<br>🛠️ Building Engineering Projects to Learn New Technologies<br>📊 Learning Observability with Grafana, Prometheus & Loki
 
 
 ## 🌐 Socials:
