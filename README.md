@@ -1,72 +1,152 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=600&lines=I'm+Om;Student;Computer+Engineering+Student;Software+Developer;Full+Stack+Developer;AI+Enthusiast"
-      alt="I'm Omkar, Computer Engineering Student, Software Developer, Full Stack Developer, AI Enthusiast"
-    >
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-
-  <a href="https://github.com/omkarpainjani">
-    <img
-      src="https://img.shields.io/github/followers/omkarpainjani?label=Followers&style=flat"
-      alt="GitHub followers"
-    >
-  </a>
-
-  <a href="https://github.com/omkarpainjani">
-    <img
-      src="https://img.shields.io/github/stars/omkarpainjani?label=Stars&style=flat"
-      alt="GitHub stars"
-    >
-  </a>
-
-</div>
-
-<br>
-
-<h2>👋 Hi, I'm Om!</h2>
-
-<p>
-  I'm a Computer Engineering student passionate about
-  software development, AI, full-stack development,
-  cloud technologies, and building useful projects.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=YOUR_GITHUB_USERNAME&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=YOUR_GITHUB_USERNAME&theme=aurora&mode=dark" width="100%" alt="Animated profile hero for Om" />
+  </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><b>Projects</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=stars">Stars</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/channels/@me) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/https.omkarrrr/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)] [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omkarpainjani@gmail.com) 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/wordmark?username=YOUR_GITHUB_USERNAME&theme=aurora&label=Om" width="100%" alt="Animated 3D wordmark for Om" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white)
+## Building with Python, AI & Data
 
-[![](https://visitcount.itsvg.in/api?id=alamimran613&icon=1&color=4)](https://visitcount.itsvg.in)
+Hi, I'm **Om** — an engineering student passionate about **Python, Artificial Intelligence, Machine Learning, Data Engineering, and Software Development**.
 
-<!-- Snake Game Repo View -->
+I'm currently building my skills from the fundamentals upward, focusing on writing better code, understanding how systems work, and turning ideas into real-world projects.
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+My current journey includes:
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=omkarpainjani&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=omkarpainjani&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=omkarpainjani&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+* 🐍 Python & Advanced Python
+* 🤖 Artificial Intelligence & Machine Learning
+* 📊 Data Engineering & Data Processing
+* 🧠 Generative AI & LLMs
+* 🗄️ SQL, Databases & Data Pipelines
+* 🌐 Full-Stack Development
+* ⚙️ APIs, FastAPI, Docker & Cloud
+* 🧩 Data Structures & Algorithms
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=omkarpainjani&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=YOUR_GITHUB_USERNAME&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/about?username=YOUR_GITHUB_USERNAME&theme=aurora&mode=dark" width="100%" alt="About Om" />
+  </picture>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## What I'm Learning
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=omkarpainjani&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=YOUR_GITHUB_USERNAME&theme=aurora" width="100%" alt="Technology stack for Om" />
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=omkarpainjani&icon=0&color=0)](https://visitcount.itsvg.in)
+### Programming
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+`Python` `JavaScript` `SQL` `HTML` `CSS`
+
+### AI / ML
+
+`NumPy` `Pandas` `Scikit-learn` `PyTorch` `LangChain` `Hugging Face`
+
+### Data Engineering
+
+`SQL` `PostgreSQL` `MySQL` `MongoDB` `Pandas` `ETL` `Data Pipelines`
+
+### Backend / Cloud
+
+`FastAPI` `REST APIs` `Docker` `Git` `GitHub` `AWS`
+
+### Currently Exploring
+
+`LLMs` `RAG` `AI Agents` `Vector Databases` `MLOps` `Data Engineering`
+
+## Selected Projects
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=YOUR_GITHUB_USERNAME&theme=aurora" width="100%" alt="Selected projects by Om" />
+</p>
+
+| Project                                                             | What it is                                                                                         |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [AI Project](https://github.com/YOUR_GITHUB_USERNAME)               | AI-powered application built with Python and modern AI tools.                                      |
+| [Data Engineering Project](https://github.com/YOUR_GITHUB_USERNAME) | Data pipeline project focused on collecting, transforming, and analyzing data.                     |
+| [Python Projects](https://github.com/YOUR_GITHUB_USERNAME)          | A collection of Python projects covering fundamentals, OOP, APIs, automation, and problem solving. |
+| [AI Assistant](https://github.com/YOUR_GITHUB_USERNAME)             | Experimental AI assistant exploring LLMs, RAG, agents, and local AI systems.                       |
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><b>Explore My Projects</b></a>
+</p>
+
+## My AI + Data Engineering Journey
+
+```text
+Python
+   ↓
+Advanced Python + OOP
+   ↓
+DSA + Problem Solving
+   ↓
+SQL + Databases
+   ↓
+Pandas + NumPy
+   ↓
+Data Engineering
+   ↓
+Machine Learning
+   ↓
+Deep Learning
+   ↓
+Generative AI + LLMs
+   ↓
+RAG + AI Agents
+   ↓
+MLOps + Cloud
+```
+
+## Engineering Signal
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=YOUR_GITHUB_USERNAME&theme=aurora" width="100%" alt="GitHub activity stats for Om" />
+</p>
+
+## A Profile That Moves
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/space-shooter.gif" width="100%" alt="Animated Space Shooter contribution game" />
+</p>
+
+## Current Focus
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=YOUR_GITHUB_USERNAME&theme=aurora&items=Python%20%26%20DSA::Building%20strong%20programming%20fundamentals|AI%20%26%20ML::Learning%20to%20build%20real%20AI%20systems|Data%20Engineering::Building%20data%20pipelines%20and%20working%20with%20large%20datasets|GenAI::Exploring%20LLMs%2C%20RAG%2C%20and%20AI%20agents" width="100%" alt="Current focus areas for Om" />
+</p>
+
+## Goals
+
+> 🚀 Become a strong **AI Engineer / Data Engineer**
+> 🧠 Build production-ready AI systems
+> 📊 Learn how data moves from source to production
+> 💻 Contribute to open source
+> 🔨 Build useful projects and learn by doing
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Learning. Building. Breaking things. Improving. 🚀</sub>
+</p>
